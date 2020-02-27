@@ -4,5 +4,5 @@
 
 **XTB** has an excellent [documentation](https://xtb-docs.readthedocs.io/), is actively developed while we speak and most excitingly **_it scales_**! Meaning, by utilizing OMP, **XTB** can handle all CPU cores and threads of a given system. Give it 3 cores, it will eat them, give XTB 128 cores (Dual AMD EPYC 7742) it will eat them too. And its fast. Nice. It runs under LINUX and WINDOWS 10 (WSL).
 
-The quantum-xtb WIKI deals with some practical tips and tricks to utilize XTB.
+The **quantum-xtb WIKI** deals with some practical tips and tricks to utilize XTB.
 
